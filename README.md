@@ -6,6 +6,9 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-active-success)
 
+## 项目网址
+https://dash.maoziyun.com/project/1753/app/codeplanet/action/126895216178233524
+
 ## 🌍 项目简介
 
 CodePlanet 是一个创意十足的 3D 可视化项目，将编程语言以星球的形式呈现。用户可以通过交互式 3D 地球探索不同的编程语言，了解它们的特性和应用场景。
