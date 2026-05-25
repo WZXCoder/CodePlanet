@@ -7,7 +7,7 @@
 ![Status](https://img.shields.io/badge/status-active-success)
 
 ## 项目网址
-https://dash.maoziyun.com/project/1753/app/codeplanet/action/126895216178233524
+https://xqzekyyaq-codeplanet-20uhm01cp.maozi.io/
 
 ## 🌍 项目简介
 
